@@ -1,0 +1,17 @@
+# 敏感配置（含密码）
+config.yaml
+
+# 运行时产生的目录
+logs/
+state/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
